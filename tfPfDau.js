@@ -33,6 +33,7 @@ var xoan=function(x,s){return'<path class="d-gio" d="M'+x+' 60 q'+(s*14)+' -10 '
 return'<defs>'+glow('ltg',2.6)+'<linearGradient id="ltx"><stop offset="0" stop-color="#e9d5ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>'+khung('#4c1d95','#a855f7','#e9d5ff','lt')+
 xoan(60,1)+xoan(110,-1)+xoan(250,1)+xoan(300,-1)+'<circle cx="180" cy="38" r="30" fill="#12061f" stroke="#7c3aed" stroke-width="2"/><g class="d-xoay"><path d="'+p+'" fill="none" stroke="url(#ltx)" stroke-width="3" stroke-linecap="round" filter="url(#ltg)"/></g>'}
 };
+window.tfPfDauSvg=function(k){return VE[k]?'<svg viewBox="0 0 360 104" preserveAspectRatio="xMidYMax meet">'+VE[k]()+'</svg>':''};
 var TAT=false;
 function gan(){
 if(TAT){[].forEach.call(document.querySelectorAll('.pf-dau'),function(x){x.parentNode.classList.remove('co-dau');x.remove()});return}
