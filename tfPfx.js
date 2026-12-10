@@ -1,7 +1,7 @@
 /* truyenfurry.blogspot.com — tfPfx.js */
 window.tfPfCanh={};
 (function(){
-var G={mada:['1dnfwNiE7C8GnYDs6TRlH8AAvWFCK2sl5','mada'],duonghan:['1stbS1EWpraHuennBDoFpklIH8jzlFkfv','ham'],samset:['1Fv44M3R0dLXtfANuQaiJLxi0mZSu1puC','sam'],matsao:['1QUbg31LAAxs1STaBpOYBAiyT5valxijl','mat'],loctim:['1ocYlDSMeJuZTwO9_SfsGhFeOVL6oRQfx','xoay']};
+var G={mada:['1dnfwNiE7C8GnYDs6TRlH8AAvWFCK2sl5','mada'],duonghan:['1stbS1EWpraHuennBDoFpklIH8jzlFkfv','ham'],samset:['1Fv44M3R0dLXtfANuQaiJLxi0mZSu1puC','sam'],matsao:['1QUbg31LAAxs1STaBpOYBAiyT5valxijl','mat'],loctim:['1l3D_o1D_CCN3q3X__TelxiSmZAs66viw=rw','tim']};
 function src(k){return'https://lh3.googleusercontent.com/d/'+G[k][0]}
 function anh(k){var g=G[k];if(!g)return'';return'<div class="pf-gw doc">'+(g[1]==='mada'?'<i class="pf-gif pf-mada" style="background-image:url('+src(k)+')"></i>':'<img class="pf-gif pf-'+g[1]+'" alt="" src="'+src(k)+'">')+'</div>'}
 window.tfPfAnh=anh;
