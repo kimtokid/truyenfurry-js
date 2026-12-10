@@ -1,7 +1,7 @@
 /* truyenfurry.blogspot.com — tfPfx.js */
 window.tfPfCanh={};
 (function(){
-var G={mada:['1dnfwNiE7C8GnYDs6TRlH8AAvWFCK2sl5','mada'],duonghan:['1stbS1EWpraHuennBDoFpklIH8jzlFkfv','ham'],samset:['1Fv44M3R0dLXtfANuQaiJLxi0mZSu1puC','sam'],matsao:['1QUbg31LAAxs1STaBpOYBAiyT5valxijl','mat'],loctim:['1qTMmF2RtFyHCBoMgTCEB3kH7OTvQCEwf=rw','tim'],chemdo:['1q1_adYaUq7UIWPNGXD0-x2SedFHfAM8h=rw','chem']};
+var G={mada:['1dnfwNiE7C8GnYDs6TRlH8AAvWFCK2sl5','mada'],duonghan:['1stbS1EWpraHuennBDoFpklIH8jzlFkfv','ham'],samset:['1Fv44M3R0dLXtfANuQaiJLxi0mZSu1puC','sam'],matsao:['1QUbg31LAAxs1STaBpOYBAiyT5valxijl','mat'],loctim:['1qTMmF2RtFyHCBoMgTCEB3kH7OTvQCEwf=rw','tim'],chemdo:['1uw-bBTgaEXQGY6G5ajstsyQGmo9zmZ5P=rw','chem']};
 function src(k){return'https://lh3.googleusercontent.com/d/'+G[k][0]}
 function anh(k){var g=G[k];if(!g)return'';return'<div class="pf-gw doc">'+(g[1]==='mada'?'<i class="pf-gif pf-mada" style="background-image:url('+src(k)+')"></i>':'<img class="pf-gif pf-'+g[1]+'" alt="" src="'+src(k)+'">')+'</div>'}
 window.tfPfAnh=anh;
